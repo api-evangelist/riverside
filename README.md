@@ -83,6 +83,12 @@ Everything profiled for Riverside is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Riverside Webhooks](https://apis.io/asyncapis/riverside/riverside-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -133,12 +139,22 @@ Postman and Open Collection request collections.
 - [Riverside Business Exports Recordings API](https://apis.io/collections/riverside/postman-riverside-recordings-api/)
 - [Riverside Business Exports Webinars API](https://apis.io/collections/riverside/postman-riverside-webinars-api/)
 
-#### Governance rules (2)
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Riverside Exports Api Phrasing Overlay](https://apis.io/overlays/riverside/riverside-exports-api-phrasing-overlay/)
+- [Riverside Productions Api Phrasing Overlay](https://apis.io/overlays/riverside/riverside-productions-api-phrasing-overlay/)
+- [Riverside Recordings Api Phrasing Overlay](https://apis.io/overlays/riverside/riverside-recordings-api-phrasing-overlay/)
+- [Riverside Webinars Api Phrasing Overlay](https://apis.io/overlays/riverside/riverside-webinars-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Riverside — business rules](https://apis.io/rules/riverside/riverside-business-rules/)
 - [Riverside — jsonschema rules](https://apis.io/rules/riverside/riverside-jsonschema-spectral-rules/)
+- [Riverside API Rules](https://apis.io/rules/riverside/riverside-rules/)
 
 #### Security (2)
 
@@ -147,11 +163,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Riverside Authentication](https://apis.io/security/riverside/riverside-authentication/)
 - [Riverside Domain Security](https://apis.io/security/riverside/riverside-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Riverside Plans Pricing](https://apis.io/plans/riverside/riverside-plans-pricing/)
+- [Riverside Price Estimates](https://apis.io/plans/riverside/riverside-price-estimates/)
 
 #### Rate limits (1)
 
@@ -169,29 +186,30 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://riverside.fm)
+- [Website](https://riverside.com)
 - [Documentation](https://docs.riverside.fm/)
+- [Getting started](https://docs.riverside.fm/quickstart)
 - [Pricing](https://riverside.fm/pricing)
 - [Support](https://support.riverside.fm)
 - [Blog](https://riverside.fm/blog)
-- [Terms of service](https://riverside.fm/terms-of-service)
+- [Terms of service](https://riverside.com/terms-conditions)
 - [Privacy policy](https://riverside.fm/privacy-policy)
 - [GitHub](https://github.com/riversidefm)
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 59.8 |
+| Contract quality | 65.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 35.5 |
+| Access clarity | 63.8 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 26.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,8 +219,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -216,8 +234,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/riverside/](https://apis.io/providers/riverside/).
 
