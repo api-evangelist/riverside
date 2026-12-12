@@ -186,7 +186,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://riverside.com)
+- [Website](https://riverside.fm)
 - [Documentation](https://docs.riverside.fm/)
 - [Getting started](https://docs.riverside.fm/quickstart)
 - [Pricing](https://riverside.fm/pricing)
